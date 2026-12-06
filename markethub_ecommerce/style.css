@@ -1,0 +1,276 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #172033;
+}
+
+.topbar {
+    background: #111c35;
+    color: white;
+    padding: 16px max(calc((100% - 1120px)/2),20px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.brand span {
+    color: #61d6b3;
+}
+
+.topbar nav {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.topbar nav a {
+    color: #e8edf7;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 28px auto;
+    padding: 0 20px;
+    min-height: 72vh;
+}
+
+.hero {
+    background: linear-gradient(120deg, #172747, #286c78);
+    color: white;
+    border-radius: 18px;
+    padding: 45px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.hero p {
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.card,
+.panel,
+.form {
+    background: white;
+    border: 1px solid #e5eaf1;
+    border-radius: 13px;
+    padding: 18px;
+    box-shadow: 0 4px 16px #17203308;
+}
+
+.card img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.card h3 {
+    margin: 12px 0 7px;
+}
+
+.price {
+    font-size: 19px;
+    font-weight: bold;
+    color: #147d70;
+}
+
+.muted {
+    color: #68758b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.btn,
+button {
+    display: inline-block;
+    background: #147d70;
+    color: white;
+    border: 0;
+    padding: 11px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.secondary {
+    background: #e7eef4;
+    color: #1c2b43;
+}
+
+.form {
+    max-width: 560px;
+}
+
+.form label {
+    display: block;
+    font-weight: bold;
+    margin: 13px 0 6px;
+}
+
+.form input,
+.form textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cfd7e3;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.form textarea {
+    min-height: 90px;
+}
+
+.alert {
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    background: #e0f6ec;
+    color: #145b40;
+}
+
+.alert.error {
+    background: #ffeded;
+    color: #8b2424;
+}
+
+.tag {
+    font-size: 12px;
+    background: #e4f5f0;
+    color: #126c5e;
+    padding: 5px 8px;
+    border-radius: 20px;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 28px 0 15px;
+    gap: 12px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    background: white;
+    border: 1px solid #e5eaf1;
+    border-radius: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #edf0f4;
+}
+
+th {
+    background: #f0f4f8;
+}
+
+.empty {
+    text-align: center;
+    padding: 25px;
+    color: #68758b;
+}
+
+.notice {
+    background: #fff8df;
+    padding: 12px;
+    border-radius: 8px;
+    color: #775d14;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.right {
+    margin-left: auto;
+}
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: #111c35;
+    color: #cbd4e5;
+    margin-top: 40px;
+}
+
+@media (max-width: 700px) {
+    .hero {
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+
+
+/* Mengatur kartu produk agar sejajar */
+.grid .card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Menyamakan ukuran gambar produk */
+.card img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+/* Mengatur tombol agar selalu berada di bawah */
+.card > .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+/* Menjaga jarak antar elemen kartu */
+.card h3 {
+    margin: 12px 0 7px;
+}
+
+.card p {
+    line-height: 1.5;
+}
+
